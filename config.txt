@@ -1,6 +1,6 @@
 version=2
 apk_version=5
-apk_url=https://raw.githubusercontent.com/whimsy1128/xbxxz/main/xbxxz.apk
+apk_url=https://raw.githubusercontent.com/whimsy1128/xbxxz/main/xbxxz.apk.b64
 linggen_nav=0.421,0.892
 linggen_rows=0.546,0.718,0.675,0.589,0.632
 linggen_plus_x=0.907
