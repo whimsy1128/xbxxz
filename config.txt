@@ -1,5 +1,5 @@
-version=4
-apk_version=7
+version=5
+apk_version=8
 apk_url=https://raw.githubusercontent.com/whimsy1128/xbxxz/main/xbxxz.apk.b64
 linggen_nav=0.421,0.892
 linggen_rows=0.546,0.718,0.675,0.589,0.632
