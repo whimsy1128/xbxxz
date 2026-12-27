@@ -1,6 +1,6 @@
-version=11
-apk_version=14
-apk_url=https://gh-proxy.com/https://raw.githubusercontent.com/whimsy1128/xbxxz/main/xbxxz.apk.b64
+version=12
+apk_version=15
+apk_url=https://raw.githubusercontent.com/whimsy1128/xbxxz/main/xbxxz.apk.b64
 linggen_nav=0.421,0.892
 linggen_rows=0.546,0.718,0.675,0.589,0.632
 linggen_plus_x=0.907
